@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="69699aed-61db-464f-a957-119006aedf55" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DM2025-Lab1-Homework.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/DM2025-Lab1-Homework.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DM2025-Lab1-Master.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/DM2025-Lab1-Master.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/freq_patterns_alt_atheism_minSup9.txt" beforeDir="false" afterPath="$PROJECT_DIR$/freq_patterns_alt_atheism_minSup9.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/freq_patterns_comp_graphics_minSup9.txt" beforeDir="false" afterPath="$PROJECT_DIR$/freq_patterns_comp_graphics_minSup9.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/freq_patterns_sci_med_minSup9.txt" beforeDir="false" afterPath="$PROJECT_DIR$/freq_patterns_sci_med_minSup9.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/freq_patterns_soc_religion_minSup9.txt" beforeDir="false" afterPath="$PROJECT_DIR$/freq_patterns_soc_religion_minSup9.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/td_freq_db_alt_atheism.csv" beforeDir="false" afterPath="$PROJECT_DIR$/td_freq_db_alt_atheism.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/td_freq_db_comp_graphics.csv" beforeDir="false" afterPath="$PROJECT_DIR$/td_freq_db_comp_graphics.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/td_freq_db_sci_med.csv" beforeDir="false" afterPath="$PROJECT_DIR$/td_freq_db_sci_med.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/td_freq_db_soc_religion_christian.csv" beforeDir="false" afterPath="$PROJECT_DIR$/td_freq_db_soc_religion_christian.csv" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6
+}</component>
+  <component name="ProjectId" id="33YrhvxJcROHkGfLONJRbznKKDS" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "main",
+    "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-e0ed3721d81e-36ea0e71a18c-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-251.25410.159" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="69699aed-61db-464f-a957-119006aedf55" name="Changes" comment="" />
+      <created>1759504968270</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1759504968270</updated>
+    </task>
+    <servers />
+  </component>
+</project>
